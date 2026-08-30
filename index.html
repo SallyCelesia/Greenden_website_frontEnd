@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenDen</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"> -->
+</head>
+
+<body>
+    <header>
+        <nav class="h-20 bg-yellow-400 flex items-center justify-between px-5 sm:px-6 md:px-8 lg:px-10">
+            <div class="logo flex items-center">
+                <h1 class="text-3xl font-bold text-green-900">GreenDen</h1>
+                <img src="./images/leaf.png" alt="logo_icon" class="w-8 h-8">
+            </div>
+            <div class="hamburger_icon lg:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="size-6 w-8 h-8">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </div>
+            <ul class="menu hidden lg:flex gap-2 lg:gap-3">
+                <li class="font-semibold hover:bg-green-800 hover:text-yellow-400 rounded-3xl  px-2 py-1">
+                    <a href="#aboutSection">About</a>
+                </li>
+                <li class="font-semibold hover:bg-green-800 hover:text-yellow-400 rounded-3xl  px-2 py-1">
+                    <a href="./contact.html">Contact</a>
+                </li>
+                <li class="font-semibold hover:bg-green-800 hover:text-yellow-400 rounded-3xl  px-2 py-1">
+                    <a href="./products.html">Products</a>
+                </li>
+            </ul>
+            <div class="hidden lg:flex lg:gap-1.5 lg:items-center">
+                <button class="font-semibold lg:flex text-yellow-400 rounded bg-green-800 py-1 px-4">Login</button>
+                <button class="font-semibold lg:flex text-yellow-400 rounded bg-green-800 py-1.5 px-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                        class="size-6 w-5 h-5">
+                        <path fill-rule="evenodd"
+                            d="M9.528 1.718a.75.75 0 0 1 .162.819A8.97 8.97 0 0 0 9 6a9 9 0 0 0 9 9 8.97 8.97 0 0 0 3.463-.69.75.75 0 0 1 .981.98 10.503 10.503 0 0 1-9.694 6.46c-5.799 0-10.5-4.7-10.5-10.5 0-4.368 2.667-8.112 6.46-9.694a.75.75 0 0 1 .818.162Z"
+                            clip-rule="evenodd" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="border-2 border-yellow-400 pb-5 sm:pb-6 md:pb-8 lg:relative lg:pb-0">
+        <div class="leftContent p-1 w-full sm:p-2 md:w-full">
+            <img src="./images/main_image.jpg" alt="homepage_image"
+                class="w-full h-64 object-cover hidden md:hidden lg:block sm:h-80 md:w-full md:h-full opacity-90 lg:backdrop-opacity-50">
+            <img src="./images/main_image_small.jpg" alt="homepage_image"
+                class="w-full h-64 object-cover lg:hidden xl:hidden sm:h-80 md:w-full md:h-full opacity-90 lg:backdrop-opacity-50">
+        </div>
+        <div
+            class="rightContent px-2 py-3 flex flex-col gap-3 sm:px-4 sm:py-4 sm:gap-4 md:px-6 md:py-6 md:gap-4 lg:absolute lg:top-40 lg:left-44 lg:bg-yellow-50 lg:shadow-2xl lg:rounded-lg lg:items-start lg:justify-start lg:px-5 lg:py-10 lg:gap-4">
+            <h2 class="text-2xl font-semibold text-center sm:text-3xl md:text-3xl lg:text-4xl text-green-800">Green Looks Good Everywhere</h2>
+            <p class="text-base font-semibold text-gray-700 mx-auto text-center w-4/5 sm:w-3/4 sm:text-base md:text-lg lg:text-xl lg:w-full ">
+                4500+ live plants & seeds,
+                handpicked from local growers.</p>
+            <button
+                class="font-semibold h-10 px-2 mx-auto rounded-sm bg-green-700 shadow-3xl text-white shadow-lg sm:h-11 sm:px-4 md:h-12 md:px-6 lg:m-0"><a href="./products.html">Explore
+                Our Products</a></button>
+        </div>
+    </main>
+
+    <section class="about my-10 py-10 px-4 sm:px-6 md:px-8 bg-green-50 " id="aboutSection">
+        <h2 class="text-3xl text-center font-bold text-green-800">About Us</h2>
+        <div class="w-full mx-auto my-5">
+            <div class="aboutSection__intro mt-5 mb-2 lg:mb-7 mx-auto w-full sm:w-4/5 md:w-4/5 lg:w-4/5">
+                <p class="text-center text-lg text-gray-700 italic">🌿 We believe every space feels better with a little
+                    greenery.</p>
+                <p class="text-justify text-base sm:text-lg md:text-xl mt-2">
+                    Our journey began in 2021, with a simple idea — to make it easy for everyone to bring the beauty of
+                    nature into their homes, gardens, and workspaces.
+                    From vibrant flowering plants and refreshing indoor greens, herbs, and gardening
+                    essentials and everything you need to make your space beautiful. we carefully select plants that are
+                    healthy, beautiful, and ready to grow with you. Whether you're a first-time plant parent or an
+                    experienced one, we're here to help you provide
+                    the perfect green companion for your space. Bringing Nature Closer to You.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="my-10 ProductsGridHoverTransition hidden lg:block">
+        <h2 class="text-3xl text-center font-bold text-green-800">Our Products</h2>
+        <div class="productsGrid mx-auto mt-5 w-11/12 h-[600px] grid grid-cols-2 grid-rows-4 gap-2 sm:w-11/12 sm:grid-cols-2 sm:grid-rows-4 md:w-4/5 md:grid-cols-2 md:grid-rows-4 lg:h-[500px] lg:w-4/5 lg:grid-cols-4 lg:grid-rows-6">
+            <div class="card relative group bg-yellow-600 col-span-1 row-span-1 sm:col-span-1 sm:row-span-1 md:col-span-1 md:row-span-1 lg:col-span-1 lg:row-span-2 rounded-md">
+                <img src="./images/soil.jpg" class="h-full w-full rounded-md block" alt="soil&fertilizers">
+                <div class="absolute inset-0 bg-black opacity-0
+                    group-hover:opacity-40 transition-opacity duration-300"></div>
+                <h3 class="absolute top-1 left-3 text-white text-base sm:text-lg md:text-lg lg:text-2xl font-semibold
+                   opacity-0 group-hover:opacity-100 transition-opacity duration-300">Soil & Fertilizers</h3>
+                <div class="text-red-900 text-xl z-2">Product 1</div>
+            </div>
+
+            <div class="card relative group bg-gray-600 col-span-1 row-span-1 sm:col-span-1 sm:row-span-1 md:col-span-1 md:row-span-1 lg:col-span-2 lg:row-span-2 rounded-md">
+                <img src="./images/outdoor_plants.jpg" class="h-full w-full rounded-md" alt="outdoor_plants">
+                <div class="absolute inset-0 bg-black opacity-0
+                    group-hover:opacity-40 transition-opacity duration-300"></div>
+                <h3 class="absolute top-1 left-3 text-white text-base sm:text-lg md:text-lg lg:text-2xl font-semibold
+                   opacity-0 group-hover:opacity-100 transition-opacity duration-300">Outdoor plants</h3>
+            </div>
+            <div class="card relative group bg-red-300 col-span-1 row-span-1 sm:col-span-1 sm:row-span-1 md:col-span-1 md:row-span-1 lg:col-span-1 lg:row-span-4 rounded-md">
+                <img src="./images/indoor_plants.jpg" class="h-full w-full rounded-md" alt="indoor_plants">
+                <div class="absolute inset-0 bg-black opacity-0
+                    group-hover:opacity-40 transition-opacity duration-300"></div>
+                <h3 class="absolute top-1 left-3 text-white text-base sm:text-lg md:text-lg lg:text-2xl font-semibold
+                   opacity-0 group-hover:opacity-100 transition-opacity duration-300">Indoor Decor Plants</h3>
+            </div>
+            <div class="card relative group bg-blue-600 col-span-1 row-span-1 sm:col-span-1 sm:row-span-1 md:col-span-1 md:row-span-1 lg:col-span-2 lg:row-span-2 rounded-md">
+                <img src="./images/medicinal_plants.jpg" class="h-full w-full rounded-md" alt="medicinal_plants">
+                <div class="absolute inset-0 bg-black opacity-0
+                    group-hover:opacity-40 transition-opacity duration-300"></div>
+                <h3 class="absolute top-1 left-3 text-white text-base sm:text-lg md:text-lg lg:text-2xl font-semibold
+                   opacity-0 group-hover:opacity-100 transition-opacity duration-300">Medicinal plants</h3>
+            </div>
+            <div class="card relative group bg-red-900 col-span-1 row-span-1 sm:col-span-1 sm:row-span-1 md:col-span-1 md:row-span-1 lg:col-span-1 lg:row-span-2 rounded-md">
+                <img src="./images/seeds.jpg" class="h-full w-full rounded-md" alt="seeds">
+                <div class="absolute inset-0 bg-black opacity-0
+                    group-hover:opacity-40 transition-opacity duration-300"></div>
+                <h3 class="absolute top-1 left-3 text-white text-base sm:text-lg md:text-lg lg:text-2xl font-semibold
+                   opacity-0 group-hover:opacity-100 transition-opacity duration-300">Seeds</h3>
+            </div>
+            <div class="card relative group bg-red-600 col-span-1 row-span-1 sm:col-span-1 sm:row-span-1 md:col-span-1 md:row-span-1 lg:col-span-1 lg:row-span-2 rounded-md">
+                <img src="./images/combo_plantss.jpg" class="h-full w-full rounded-md" alt="combo_packs">
+                <div class="absolute inset-0 bg-black opacity-0
+                    group-hover:opacity-40 transition-opacity duration-300"></div>
+                <h3 class="absolute top-1 left-3 text-white text-base sm:text-lg md:text-lg lg:text-2xl font-semibold
+                   opacity-0 group-hover:opacity-100 transition-opacity duration-300">Combo Packs</h3>
+            </div>
+            <div class="card relative group bg-red-600 col-span-1 row-span-1 sm:col-span-1 sm:row-span-1 md:col-span-1 md:row-span-1 lg:col-span-2 lg:row-span-2 rounded-md overflow-hidden">
+                <img src="./images/samplings.jpg" class="h-full w-full rounded-md" alt="saplings">
+                <div class="absolute inset-0 bg-black opacity-0
+                    group-hover:opacity-40 transition-opacity duration-300"></div>
+                <h3 class="absolute top-1 left-3 text-white text-base sm:text-lg md:text-lg lg:text-2xl font-semibold
+                   opacity-0 group-hover:opacity-100 transition-opacity duration-300">Saplings</h3>
+            </div>
+            <div class="card relative group bg-yellow-600 col-span-1 row-span-1 sm:col-span-1 sm:row-span-1 md:col-span-1 md:row-span-1 lg:col-span-1 lg:row-span-2 rounded-md overflow-hidden">
+                <img src="./images/essentials.jpg" class="h-full w-full rounded-md" alt="Gardening_essentials">
+                <div class="absolute inset-0 bg-black opacity-0
+                    group-hover:opacity-40 transition-opacity duration-300"></div>
+                <h3 class="absolute top-1 left-3 text-white text-base sm:text-lg md:text-lg lg:text-2xl font-semibold
+                   opacity-0 group-hover:opacity-100 transition-opacity duration-300">Gardening Essentials</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="choose_us mt-10 py-10 px-6 bg-green-50">
+        <div class="max-w-6xl mx-auto">
+
+            <!-- Section Heading -->
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold text-green-800">
+                    Why Choose Us?
+                </h2>
+            </div>
+
+            <!-- Cards -->
+            <div class="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 justify-center gap-5">
+
+                <!-- Card 1 -->
+                <div class="bg-white rounded-2xl p-8 text-center shadow-md
+                        hover:shadow-2xl transition duration-300">
+
+                    <div class="w-16 h-16 mx-auto mb-5 rounded-full
+                            border-2 border-green-600
+                            flex items-center justify-center">
+                        <span class="text-3xl">🌿</span>
+                    </div>
+
+                    <h3 class="text-lg font-semibold text-green-800 ">
+                        Plants Available for Every Space and Every Style
+                    </h3>
+                </div>
+
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-2xl p-8 text-center shadow-md
+                        hover:shadow-2xl transition duration-300">
+
+                    <div class="w-16 h-16 mx-auto mb-5 rounded-full
+                            border-2 border-green-600
+                            flex items-center justify-center">
+                        <span class="text-3xl">🌱</span>
+                    </div>
+
+                    <h3 class="text-lg font-semibold text-green-800 ">
+                        All garden essentials are available here, to create your perfect garden.
+                    </h3>
+                </div>
+
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-2xl p-8 text-center shadow-md
+                        hover:shadow-2xl transition duration-300">
+
+                    <div class="w-16 h-16 mx-auto mb-5 rounded-full
+                            border-2 border-green-600
+                            flex items-center justify-center">
+                        <span class="text-3xl">🪴</span>
+                    </div>
+
+                    <h3 class="text-lg font-semibold text-green-800 ">
+                        Find the right plants for your space with just a few clicks
+                    </h3>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="bg-yellow-400">
+        <div class="mx-auto w-full px-4 py-6 sm:px-6 sm:py-6 md:px-8 md:py-8 lg:py-8 lg:px-10">
+            <div class="md:flex md:justify-between">
+
+                <div class="flex flex-col gap-8 lg:flex lg:justify-evenly lg:gap-10 sm:flex-row sm:flex-wrap sm:gap-8 sm:justify-between md:flex-nowrap md:gap-6 md:justify-between">
+                    <div class="w-full sm:w-[45%] md:w-auto">
+                        <h2 class="mb-6 text-lg text-green-900 font-semibold uppercase">About Us</h2>
+                        <ul class="text-body font-medium flex flex-col gap-2 lg:flex lg:flex-col lg:gap-3">
+                            <li>
+                                <a href="#" class="hover:underline">Our Journey</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:underline">Careers</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:underline">FAQs</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:underline">Blogs</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="w-full sm:w-[45%] md:w-auto">
+                        <h2 class="mb-6 text-lg text-green-900 font-semibold uppercase">Services</h2>
+                        <ul class="text-body font-medium flex flex-col gap-2 lg:flex lg:flex-col lg:gap-3">
+                            <li>
+                                <a href="" class="hover:underline">Outdoor Garden Setup</a>
+                            </li>
+                            <li>
+                                <a href="" class="hover:underline">Giftings Orders</a>
+                            </li>
+                            <li>
+                                <a href="" class="hover:underline">Rental Decor plants</a>
+                            </li>
+                            <li>
+                                <a href="" class="hover:underline">Garden Maintainance</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="w-full sm:w-[45%] md:w-auto">
+                        <h2 class="mb-6 text-lg text-green-900 font-semibold uppercase">Get Help</h2>
+                        <ul class="text-body font-medium flex flex-col gap-2 lg:flex lg:flex-col lg:gap-3">
+                            <li>
+                                <a href="#" class="hover:underline">Cancel & Refund</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:underline">Planting Guidance</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:underline">Track Order</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:underline">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="w-full sm:w-[45%] md:w-auto">
+                        <h2 class="mb-6 text-lg text-green-900 font-semibold uppercase">Legal</h2>
+                        <ul class="text-body font-medium flex flex-col gap-2 lg:flex lg:flex-col lg:gap-3">
+                            <li>
+                                <a href="#" class="hover:underline">Terms &amp; Conditions</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:underline">Privacy Policy</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:underline">Shipping Policy</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-6 border border-green-800 opacity-40 sm:mx-auto lg:mt-8" />
+            <div class="flex flex-col gap-3 sm:flex sm:items-center sm:gap-4 sm:justify-between lg:flex-end">
+                <div class="logo flex items-center">
+                    <h1 class="text-3xl font-bold text-green-900">GreenDen</h1>
+                    <img src="./images/leaf.png" alt="logo_icon" class="w-8 h-8">
+                </div>
+                <span class="text-sm text-body sm:text-center">&copy; 2026 <a href="#"
+                        class="hover:underline">Greenden</a>. All Rights Reserved.
+                </span>
+                <div class="flex gap-3 mt-4 sm:justify-center sm:mt-0 sm:gap-4 lg:w-1/5 lg:gap-3">
+                    <a href="#">
+                        <i class="fa-brands fa-instagram text-xl"></i>
+                    </a>
+                    <a href="#">
+                        <i class="fa-brands fa-x-twitter text-xl"></i>
+                    </a>
+                    <a href="#">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                    </a>
+                    <a href="#">
+                        <i class="fa-brands fa-facebook text-xl"></i>
+                    </a>
+                    <a href="#">
+                        <i class="fa-brands fa-youtube text-xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
